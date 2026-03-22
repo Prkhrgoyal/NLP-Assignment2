@@ -1,3 +1,6 @@
 pandas
-nltk
 numpy
+nltk
+torch
+rouge-score
+tqdm
